@@ -1,0 +1,14 @@
+out/
+out2/
+*.tar.gz
+TOP5-NOTE.md
+RUN-NOTES.md
+prompt.txt
+shoot.mjs
+playtest-node.mjs
+competition-detail.json
+kit.json
+quota-before.json
+CLAIM-CODE.md
+bundle.tar.gz
+node_modules/
